@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Descarga Ecommerce Móvil</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: url('https://images.unsplash.com/photo-1515168833906-d2a3b82b3029?auto=format&fit=crop&w=1200&q=80') no-repeat center center fixed;
+            background-size: cover;
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+        }
+        .overlay {
+            position: fixed;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(0,0,0,0.55);
+            z-index: 0;
+        }
+        .container {
+            position: relative;
+            z-index: 1;
+            max-width: 420px;
+            margin: 70px auto;
+            background: rgba(255,255,255,0.97);
+            padding: 38px 28px 32px 28px;
+            border-radius: 18px;
+            box-shadow: 0 4px 32px rgba(0,0,0,0.13);
+            text-align: center;
+        }
+        h1 {
+            color: #1a237e;
+            font-size: 2.1em;
+            margin-bottom: 10px;
+        }
+        .desc {
+            margin-bottom: 28px;
+            color: #333;
+            font-size: 1.08em;
+        }
+        .download-btn {
+            display: block;
+            width: 100%;
+            background: linear-gradient(90deg, #1976d2 0%, #00bcd4 100%);
+            color: #fff;
+            border: none;
+            padding: 18px;
+            border-radius: 10px;
+            font-size: 1.15em;
+            font-weight: 600;
+            cursor: pointer;
+            margin-bottom: 28px;
+            box-shadow: 0 2px 8px rgba(25,118,210,0.13);
+            transition: background 0.2s, transform 0.2s;
+        }
+        .download-btn:hover {
+            background: linear-gradient(90deg, #1565c0 0%, #0097a7 100%);
+            transform: translateY(-2px) scale(1.03);
+        }
+        .admin-info {
+            background: #f1f8e9;
+            padding: 16px 12px 10px 12px;
+            border-radius: 8px;
+            color: #2e7d32;
+            font-size: 1em;
+            margin-top: 10px;
+            box-shadow: 0 1px 4px rgba(46,125,50,0.07);
+        }
+        .admin-info strong {
+            color: #1976d2;
+        }
+        .logo {
+            width: 70px;
+            margin-bottom: 18px;
+        }
+        @media (max-width: 600px) {
+            .container { max-width: 98vw; padding: 18px 4vw; }
+            h1 { font-size: 1.3em; }
+        }
+    </style>
+</head>
+<body>
+    <div class="overlay"></div>
+    <div class="container">
+        <img src="https://cdn-icons-png.flaticon.com/512/891/891419.png" alt="Ecommerce Logo" class="logo" />
+        <h1>Descarga la App Ecommerce</h1>
+        <p class="desc">Obtén la aplicación móvil de nuestro ecommerce y comienza a comprar o administrar tu tienda desde tu dispositivo Android de forma fácil y segura.</p>
+        <a href="app-release.apk" download class="download-btn">Descargar APK</a>
+        <div class="admin-info">
+            <p><strong>¿Eres administrador?</strong></p>
+            <p>Accede con el siguiente usuario y contraseña para funciones administrativas:</p>
+            <ul style="text-align:left; margin: 0 auto; max-width: 260px;">
+                <li><strong>Usuario:</strong> admin3@gmail.com</li>
+                <li><strong>Contraseña:</strong> admin3</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
